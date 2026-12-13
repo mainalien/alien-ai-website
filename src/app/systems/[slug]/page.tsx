@@ -86,7 +86,9 @@ export default async function SystemDetailPage({
           <Reveal delay={0.24}>
             <div className="mt-10 flex flex-col sm:flex-row gap-3">
               <a
-                href="mailto:aliens@alienai.llc?subject=Inquiry%20about%20the%20AI%20Recruiting%20System"
+                href={`mailto:aliens@alienai.llc?subject=${encodeURIComponent(
+                  "Inquiry about " + sys.title
+                )}`}
                 className="inline-flex items-center justify-between gap-3 bg-ink text-parchment rounded-full pl-6 pr-3 py-3 text-[15px] font-medium no-underline hover:bg-ember-deep transition-colors group"
               >
                 <span>Start a project</span>

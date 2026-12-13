@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export function Hero() {
   return (
     <section className="relative px-6 md:px-10 pt-10 md:pt-24 pb-14 md:pb-32 overflow-hidden">
@@ -35,7 +37,7 @@ export function Hero() {
                 →
               </span>
             </a>
-            <a
+            <Link
               href="/systems/"
               className="inline-flex items-center justify-between gap-3 border border-ink/15 text-ink rounded-full pl-6 pr-3 py-3 text-[15px] font-medium no-underline hover:border-ink/40 transition-colors group"
             >
@@ -43,7 +45,7 @@ export function Hero() {
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-ink/8 text-ink group-hover:bg-ink group-hover:text-parchment transition-colors">
                 ↗
               </span>
-            </a>
+            </Link>
           </div>
         </div>
 
