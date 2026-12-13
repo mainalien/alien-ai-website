@@ -45,7 +45,7 @@ The scale is functional, not strict. The site uses `clamp()` heavily so headline
 | Token | Mobile min | Desktop max | Use |
 |---|---|---|---|
 | `display` | 48px | 168px | Hero h1 |
-| `h1` | 48px | 120px | Section h1 (About, Solutions, Results, Contact) |
+| `h1` | 48px | 120px | Section h1 (About, Systems, Results, Contact, Brand) |
 | `h2` | 36px | 88px | Solutions h2, "Where we build" |
 | `h3` | 22px | 30px | Card titles, sub-headings |
 | `lead` | 17px | 22px | Hero subhead, lead paragraphs |

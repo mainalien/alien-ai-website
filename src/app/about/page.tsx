@@ -15,7 +15,7 @@ const beliefs = [
   },
   {
     title: "Production is the entire job.",
-    body: "Most of what is called &ldquo;AI&rdquo; today is a demo. A short, brilliant, unaccountable demo. The gap between a working prototype and a system a business can actually rely on is the entire job — and that is the gap we close.",
+    body: "Most of what is called “AI” today is a demo. A short, brilliant, unaccountable demo. The gap between a working prototype and a system a business can actually rely on is the entire job — and that is the gap we close.",
   },
   {
     title: "Outcomes, not output.",
@@ -80,10 +80,9 @@ export default function AboutPage() {
                   <h2 className="display text-[26px] md:text-[34px] leading-[1.1] text-ink">
                     {b.title}
                   </h2>
-                  <p
-                    className="text-[15.5px] leading-[1.7] text-graphite"
-                    dangerouslySetInnerHTML={{ __html: b.body }}
-                  />
+                  <p className="text-[15.5px] leading-[1.7] text-graphite">
+                    {b.body}
+                  </p>
                 </article>
               </Reveal>
             ))}

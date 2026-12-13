@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: "AlienAI",
     type: "website",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "AlienAI" }],
+    images: [{ url: "/og.svg", width: 1200, height: 630, alt: "AlienAI" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "AlienAI — Higher order intelligence for business",
     description:
       "Production AI systems for the work modern businesses run on. Built once, configured to your stack, deployed to run.",
-    images: ["/og.png"],
+    images: ["/og.svg"],
   },
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],

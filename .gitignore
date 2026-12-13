@@ -7,3 +7,4 @@ out
 .vercel
 .claude
 next-env.d.ts
+*.tsbuildinfo

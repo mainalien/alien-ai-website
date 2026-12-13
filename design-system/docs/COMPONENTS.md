@@ -95,7 +95,7 @@ Hairline border, transparent background. Inverts on hover (the circle bg becomes
 ### Plain eyebrow
 
 ```html
-<p class="eyebrow">Custom AI software, built for production</p>
+<p class="eyebrow">Production AI systems, built to run</p>
 ```
 
 Lowercase Geist Mono 11px, tracked `0.18em`, uppercase via CSS, graphite color.
